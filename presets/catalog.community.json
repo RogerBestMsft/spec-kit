@@ -256,6 +256,35 @@
       "created_at": "2026-04-09T08:00:00Z",
       "updated_at": "2026-04-27T08:00:00Z"
     },
+    "fx-to-dotnet-sdd": {
+      "name": ".NET Framework Migration SDD Preset",
+      "id": "fx-to-dotnet-sdd",
+      "version": "0.8.0",
+      "description": "Companion preset for the fx-to-dotnet extension. Overrides core speckit.tasks, speckit.implement, and the plan-template so migration content is owned end-to-end by fx-to-dotnet hooks and core never emits competing migration tasks or plan content.",
+      "author": "Microsoft",
+      "repository": "https://github.com/RogerBestMsft/spec-kit-FxToNet",
+      "download_url": "https://github.com/RogerBestMsft/spec-kit-FxToNet/releases/download/v0.8.0/fx-to-dotnet.zip",
+      "homepage": "https://github.com/RogerBestMsft/spec-kit-FxToNet",
+      "documentation": "https://github.com/RogerBestMsft/spec-kit-FxToNet/blob/main/README.md",
+      "license": "MIT",
+      "requires": {
+        "speckit_version": ">=0.7.2",
+        "extensions": [
+          "fx-to-dotnet"
+        ]
+      },
+      "provides": {
+        "templates": 3
+      },
+      "tags": [
+        "dotnet",
+        "migration",
+        "sdd",
+        "preset"
+      ],
+      "created_at": "2026-05-04T00:00:00Z",
+      "updated_at": "2026-05-04T00:00:00Z"
+    },
     "isaqb-architecture-governance": {
       "name": "iSAQB Architecture Governance",
       "id": "isaqb-architecture-governance",
