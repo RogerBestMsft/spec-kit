@@ -768,7 +768,7 @@
         ]
       },
       "provides": {
-        "commands": 19,
+        "commands": 12,
         "hooks": 5
       },
       "tags": [
